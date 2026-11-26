@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Gestalt</title>
+<meta name="description" content="Política de Privacidade do Gestalt, agenda gamificada para Android.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <a class="back" href="./">← Gestalt</a>
+  <h1>Política de Privacidade</h1>
+  <p class="muted">Vigente desde 26 de novembro de 2026</p>
+
+  <p>O <strong>Gestalt</strong> é uma agenda pessoal gamificada para Android. Esta política explica quais dados o
+  app usa e como eles são tratados. Resumo: <strong>seus dados ficam com você</strong> — no seu aparelho e, se você
+  escolher, no seu próprio Google Drive.</p>
+
+  <h2>1. Dados armazenados no aparelho</h2>
+  <p>Atividades, conclusões, sessões de foco, categorias, preferências e progresso (XP, níveis e conquistas) são
+  guardados <strong>somente no armazenamento local do seu aparelho</strong>. O Gestalt não tem servidores, não exige
+  conta, não exibe anúncios e não usa ferramentas de análise ou rastreamento. Nenhum dado é enviado ao
+  desenvolvedor.</p>
+
+  <h2>2. Backup no Google Drive (opcional)</h2>
+  <p>Se você tocar em <em>Conectar ao Google Drive</em>, o app solicita a sua autorização para o escopo
+  <code>https://www.googleapis.com/auth/drive.file</code>. Com ele, o Gestalt consegue
+  <strong>criar, ler e apagar apenas os arquivos que ele mesmo criou</strong> — uma pasta chamada
+  “Gestalt (backups)” e os arquivos de backup dentro dela. O app <strong>não tem acesso</strong> a nenhum outro
+  arquivo do seu Drive.</p>
+  <ul>
+    <li>Os backups contêm os mesmos dados descritos no item 1, em formato JSON.</li>
+    <li>A transferência é feita diretamente entre o seu aparelho e o Google Drive, por conexão criptografada
+      (HTTPS). O desenvolvedor não recebe nem consegue ver esses dados.</li>
+    <li>O app usa as informações básicas da conta retornadas pelo Drive (nome e e-mail) apenas para mostrar, na
+      tela de Ajustes, qual conta está conectada. Elas ficam salvas somente no aparelho.</li>
+    <li>O app mantém as 20 cópias mais recentes e apaga as mais antigas dessa pasta.</li>
+    <li>Você pode desconectar a qualquer momento em <em>Ajustes → Dados → Desconectar</em> ou em
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Os backups já
+      enviados continuam no seu Drive até que você os apague.</li>
+  </ul>
+  <p class="callout">O uso e a transferência, para qualquer outro app, de informações recebidas das APIs do Google
+  seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário
+  dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. O Gestalt não usa esses dados para
+  publicidade, não os vende e não os transfere a terceiros.</p>
+
+  <h2>3. Backup automático do Android</h2>
+  <p>Como outros apps, o Gestalt participa do backup automático do sistema Android, que pode guardar os dados do
+  app na sua conta Google para restaurá-los ao reinstalar o app ou trocar de aparelho. Esse recurso é controlado
+  pelo Android e pela sua conta Google (Configurações → Contas e backup) e pode ser desativado por você.</p>
+
+  <h2>4. Permissões do aparelho</h2>
+  <ul>
+    <li><strong>Notificações e alarmes exatos:</strong> para lembrar suas atividades no horário escolhido.</li>
+    <li><strong>Iniciar ao ligar o aparelho:</strong> para reagendar os lembretes após reiniciar.</li>
+    <li><strong>Vibração:</strong> para o retorno tátil ao concluir atividades.</li>
+    <li><strong>Internet:</strong> usada somente para o backup no Google Drive, quando você o ativa.</li>
+  </ul>
+
+  <h2>5. Exclusão dos dados</h2>
+  <p>Você pode apagar tudo em <em>Ajustes → Dados → Apagar todos os dados</em>, ou desinstalando o app. Os backups
+  no Google Drive podem ser apagados diretamente no seu Drive (pasta “Gestalt (backups)”).</p>
+
+  <h2>6. Crianças</h2>
+  <p>O Gestalt não é direcionado a crianças e não coleta intencionalmente dados de ninguém.</p>
+
+  <h2>7. Alterações</h2>
+  <p>Se esta política mudar, a nova versão será publicada nesta página com a data de vigência atualizada.</p>
+
+  <h2>8. Contato</h2>
+  <p>Dúvidas ou solicitações: abra uma mensagem em
+  <a href="https://github.com/lucaselpidio/gestalt/issues">github.com/lucaselpidio/gestalt/issues</a>.</p>
+</main>
+</body>
+</html>
